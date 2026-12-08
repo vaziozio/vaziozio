@@ -57,16 +57,62 @@ I focus on bridging the gap between prototype AI and real-world production syste
 
 ---
 
-## 🌟 Featured Projects
+## 🚀 Featured Project
 
-### 1. IAkare Forge
-Declarative AI infrastructure for secure, observable and production-grade agentic systems.
+### IAkare Forge
 
-### 2. Agentic Scheduling Assistant
-AI assistant for appointment scheduling, rescheduling, cancellations and customer support.
+**Design, validate and orchestrate production-grade AI systems.**
 
-### 3. LLM Interview Study Platform
-Interactive learning app with questions/cards about transformers, RAG, evals, MCP and AI engineering.
+IAkare Forge is an AI infrastructure platform under development,
+designed to bridge the gap between low-code AI prototyping
+and production-grade software engineering.
+
+It brings architecture design, agent orchestration, security,
+observability and continuous evaluation into a unified,
+provider-agnostic environment.
+
+#### 🎯 Core capabilities
+
+- **Visual Architecture Design** — Design AI workflows
+  through an interactive canvas and declarative configurations.
+
+- **Agentic Orchestration** — Define multi-agent systems,
+  tool integrations, RAG pipelines and MCP-based workflows.
+
+- **Multi-Provider Architecture** — Support for OpenAI,
+  Anthropic, Gemini and self-hosted models.
+
+- **Security & Governance** — Architecture validation,
+  execution boundaries, tool permissions and egress policies.
+
+- **Observability** — Integration with Langfuse,
+  OpenTelemetry and Datadog for end-to-end visibility.
+
+- **Continuous Evaluation** — Golden datasets, regression
+  testing, statistical evaluation and quality monitoring
+  throughout the AI system lifecycle.
+
+- **Engineering-First Approach** — Version-controlled
+  architecture, reproducible configurations and
+  CI/CD-oriented workflows.
+
+#### 🧩 Engineering philosophy
+
+IAkare Forge is built around five fundamental principles:
+
+- Security by design
+- Observability by default
+- Evaluation-driven development
+- Provider independence
+- Architecture as code
+
+The goal is not to abstract engineering away,
+but to make complex AI engineering more systematic,
+governable and maintainable.
+
+![Status](https://img.shields.io/badge/Status-Active_Development-238636?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/Architecture-Provider_Agnostic-8957E5?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-AI_Infrastructure-1F6FEB?style=for-the-badge)
 
 ---
 
@@ -74,7 +120,7 @@ Interactive learning app with questions/cards about transformers, RAG, evals, MC
 
 - LinkedIn: https://www.linkedin.com/in/douglas-hebert/
 - Website: https://www.iakare.com
-- Email: seuemail@email.com
+- Email: douglas.ai.dev@email.com
 
 ---
 
